@@ -1,6 +1,11 @@
 # machine_operations.py
 
-"""Base file for machine operations."""
+"""Base file for machine operations.
+Agregar informacion de la version del modulo
+Nombre de los integrantes
+Fecha
+
+"""
 
 # ATM password
 PASSWORD = "1234"
