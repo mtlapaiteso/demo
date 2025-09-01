@@ -2,6 +2,9 @@
 """
 Coffee machine class inheriting from Machine, managing resources
 and coffee making.
+Agregar Version del Codigo
+Nombre de los integrantes
+Fecha
 """
 from machine_operations import set_amount
 
